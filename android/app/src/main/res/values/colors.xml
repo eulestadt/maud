@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="maud_ink">#FF1A1714</color>
+    <color name="maud_cream">#FFF3EDE3</color>
+    <color name="maud_olive">#FF3F5B45</color>
+    <color name="maud_clay">#FFB85C38</color>
+    <color name="maud_mist">#FFE7DFD2</color>
+    <color name="ic_launcher_background">#FF3F5B45</color>
+</resources>
